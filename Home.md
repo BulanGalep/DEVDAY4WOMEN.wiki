@@ -17,3 +17,11 @@ y modificar
 public Rectangle obtenerLimites() {
 		return new Rectangle(x, 550, 60, 10);
 
+Para que la raqueta vaya más rápido debes modificar el código en el área.
+public void  keyPressed(KeyEvent e) {
+		if (e.getKeyCode() == KeyEvent.VK_LEFT) {
+			xa = -3;
+		}
+		if (e.getKeyCode() == KeyEvent.VK_RIGHT) {
+			xa = 3;
+		}
